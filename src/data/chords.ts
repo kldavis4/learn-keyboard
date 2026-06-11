@@ -74,6 +74,9 @@ export const CHORD_SHAPES: Record<string, ChordShape> = {
   F2: shape('F (2nd)', 'C4:1 F4:3 A4:5'),
   G1: shape('G (1st)', 'B3:1 D4:2 G4:5'),
   G2: shape('G (2nd)', 'D4:1 G4:3 B4:5'),
+  // F root voiced an octave up (F4–A4–C5) so the Day 20 voice-led path keeps
+  // the right hand stationary next to C1/Am2 rather than dropping an octave.
+  Fvl: shape('F', 'F4:1 A4:3 C5:5'),
 
   // ─── Left-hand single roots (Week 3) — pinky in the low register ──────────
   'LH-C': shape('C root', 'C2:5'),
@@ -81,11 +84,11 @@ export const CHORD_SHAPES: Record<string, ChordShape> = {
   'LH-F': shape('F root', 'F2:5'),
   'LH-G': shape('G root', 'G2:5'),
 
-  // ─── Left-hand root + 5th (Week 5) — pinky on root, ring on 5th ────────────
-  'C5th': shape('C + 5th', 'C2:5 G2:4'),
-  'A5th': shape('A + 5th', 'A2:5 E3:4'),
-  'F5th': shape('F + 5th', 'F2:5 C3:4'),
-  'G5th': shape('G + 5th', 'G2:5 D3:4'),
+  // ─── Left-hand root + 5th (Week 5) — pinky on root, thumb on 5th ───────────
+  'C5th': shape('C + 5th', 'C2:5 G2:1'),
+  'A5th': shape('A + 5th', 'A2:5 E3:1'),
+  'F5th': shape('F + 5th', 'F2:5 C3:1'),
+  'G5th': shape('G + 5th', 'G2:5 D3:1'),
 
   // ─── Left-hand arpeggio note-sets (Week 5) — root → 5th → octave ──────────
   'C-arp': shape('C arpeggio', 'C2 G2 C3'),

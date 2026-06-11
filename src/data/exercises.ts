@@ -80,7 +80,7 @@ export const DAYS: Day[] = [
           { type: 'keys', content: 'F . A . C  (fingers: 1 – 3 – 5)' },
           { type: 'chord', content: 'F major', chords: ['F'] },
           { type: 'text', content: 'F chord 10 times alone. Then C → F → C → F.' },
-          { type: 'key',  content: 'F to C is the hardest jump this week — your thumb crosses one white key. Slow down specifically on that move.' },
+          { type: 'key',  content: 'F to C is the hardest jump this week — your thumb leaps a fifth, from F up to C. Slow down specifically on that move.' },
           { type: 'text', content: 'Three-chord loop: C(4) → Am(4) → F(4). Repeat 4 times.' },
         ],
       },
@@ -108,7 +108,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Find G below Middle C. Thumb on G.' },
           { type: 'keys', content: 'G . B . D  (fingers: 1 – 2 – 5)' },
           { type: 'chord', content: 'G major', chords: ['G'] },
-          { type: 'text', content: 'Note: B sits between two black keys. The finger placement feels different at first.' },
+          { type: 'text', content: 'Note: B is the white key just left of C, right after the group of three black keys. The finger placement feels different at first.' },
           { type: 'text', content: 'G chord 10 times alone. Then F → G → F → G.' },
           { type: 'key',  content: 'Try both 1–2–5 and 1–3–5 fingerings. Use whichever feels more stable.' },
         ],
@@ -489,7 +489,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Goal: play C → Am → F → G choosing the inversion that keeps your hand most stationary.' },
           { type: 'text', content: 'Suggested voice-led path:' },
           { type: 'keys', content: 'C: E–G–C (1st)  →  Am: E–A–C (2nd)  →  F: F–A–C (root)  →  G: D–G–B (2nd)' },
-          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'F', 'G2'] },
+          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'Fvl', 'G2'] },
           { type: 'text', content: 'This path means your right hand barely moves. Most notes are shared or adjacent.' },
           { type: 'text', content: 'Play this specific sequence 8 times slowly. Left hand: root notes as before.' },
           { type: 'key',  content: 'It will feel awkward. That\'s the new motor pattern forming. Keep going slowly.' },
@@ -517,7 +517,7 @@ export const DAYS: Day[] = [
         label: 'Main drill', duration: '6 min',
         instructions: [
           { type: 'text', content: 'Same voice-led path: 1st-inv C → 2nd-inv Am → root F → 2nd-inv G.' },
-          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'F', 'G2'] },
+          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'Fvl', 'G2'] },
           { type: 'text', content: 'Gradually increase tempo over 6 minutes. Stay clean — if you miss, slow down.' },
           { type: 'text', content: 'Add the Day 16 rhythm pattern (play–hold–play–hold) in the right hand.' },
           { type: 'key',  content: 'Adding rhythm to inversions at the same time is ambitious. If it\'s too much, drop the rhythm and add it back next session.' },
@@ -541,8 +541,8 @@ export const DAYS: Day[] = [
       {
         label: 'Drill', duration: '8 min',
         instructions: [
-          { type: 'text', content: 'Left hand: pinky on root, ring finger on 5th, played simultaneously.' },
-          { type: 'keys', content: 'LH C: pinky=C ring=G  |  Am: pinky=A ring=E  |  F: pinky=F ring=C  |  G: pinky=G ring=D' },
+          { type: 'text', content: 'Left hand: pinky on root, thumb on 5th, played simultaneously.' },
+          { type: 'keys', content: 'LH C: pinky=C thumb=G  |  Am: pinky=A thumb=E  |  F: pinky=F thumb=C  |  G: pinky=G thumb=D' },
           { type: 'chord', content: 'Left hand: root + 5th', chords: ['C5th', 'A5th', 'F5th', 'G5th'] },
           { type: 'text', content: 'Left hand alone first: C root+5th 8 times, then Am, F, G.' },
           { type: 'text', content: 'Then full loop: LH root+5th + RH voice-led chords.' },
@@ -591,7 +591,7 @@ export const DAYS: Day[] = [
       {
         label: 'Drill', duration: '8 min',
         instructions: [
-          { type: 'text', content: 'Arpeggio: left pinky plays root (beat 1) → 5th (beat 2) → root one octave up (beat 3) → rest (beat 4).' },
+          { type: 'text', content: 'Arpeggio: left hand plays root (pinky, beat 1) → 5th (index, beat 2) → root one octave up (thumb, beat 3) → rest (beat 4).' },
           { type: 'keys', content: 'C arpeggio:  C(beat1)  →  G(beat2)  →  C-high(beat3)  →  rest(beat4)' },
           { type: 'chord', content: 'Left-hand arpeggios (root → 5th → octave)', chords: ['C-arp', 'A-arp', 'F-arp', 'G-arp'] },
           { type: 'text', content: 'Practice C arpeggio alone for 2 minutes. Hand stays in position — only fingers move.' },
@@ -623,7 +623,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Full combination: LH arpeggio + RH voice-led inversions.' },
           { type: 'keys', content: 'RH: E–G–C  →  E–A–C  →  F–A–C  →  D–G–B  |  LH: arpeggios on C, A, F, G' },
-          { type: 'chord', content: 'Right hand (voice-led)', chords: ['C1', 'Am2', 'F', 'G2'] },
+          { type: 'chord', content: 'Right hand (voice-led)', chords: ['C1', 'Am2', 'Fvl', 'G2'] },
           { type: 'text', content: 'Start with just C and Am for 2 minutes. Add F, then G.' },
           { type: 'key',  content: 'This combination is what players use for ballads. You\'re building a real technique.' },
           { type: 'text', content: '3 complete loops at a slow musical tempo.' },
