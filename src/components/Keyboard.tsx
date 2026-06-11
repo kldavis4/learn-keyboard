@@ -19,6 +19,7 @@ const C_BORDER = '#CFCCC3'
 const C_NORMAL_BLACK = '#2C2C2A'
 const C_HIGHLIGHT = '#0F6E56' // teal
 const C_FINGER = '#ffffff'
+const C_LABEL = '#9A9892' // note-letter on un-highlighted white keys
 
 export default function Keyboard({ notes, label }: { notes: Note[]; label?: string }) {
   // Highlight lookup + finger numbers, keyed by "pitchClass:octave".
@@ -43,7 +44,9 @@ export default function Keyboard({ notes, label }: { notes: Note[]; label?: stri
     const ordinal = ((w % 7) + 7) % 7
     const pc = PC_BY_ORDINAL[ordinal]
     const x = MARGIN + (w - startWhite) * WHITE_W
+    const cx = x + WHITE_W / 2
     const on = isOn(pc, octave)
+    const finger = fingers.get(`${pc}:${octave}`)
 
     whiteKeys.push(
       <g key={`w-${w}`}>
@@ -57,18 +60,30 @@ export default function Keyboard({ notes, label }: { notes: Note[]; label?: stri
           stroke={C_BORDER}
           strokeWidth={1}
         />
-        {on && fingers.get(`${pc}:${octave}`) != null && (
+        {on && finger != null && (
           <text
-            x={x + WHITE_W / 2}
-            y={MARGIN + WHITE_H - 9}
+            x={cx}
+            y={MARGIN + WHITE_H - 20}
             textAnchor="middle"
             fontSize={10}
             fontWeight={700}
             fill={C_FINGER}
           >
-            {fingers.get(`${pc}:${octave}`)}
+            {finger}
           </text>
         )}
+        {/* Note letter at the bottom of every white key for orientation. */}
+        <text
+          x={cx}
+          y={MARGIN + WHITE_H - 6}
+          textAnchor="middle"
+          fontSize={8}
+          fontWeight={600}
+          fill={on ? C_NORMAL_WHITE : C_LABEL}
+          fillOpacity={on ? 0.85 : 1}
+        >
+          {NOTE_NAMES[pc]}
+        </text>
       </g>
     )
 
