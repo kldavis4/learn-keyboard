@@ -21,6 +21,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'C chord, count 1–2–3–4, lift, pause, repeat.' },
           { type: 'keys', content: 'C . E . G  (fingers: 1 – 3 – 5)' },
+          { type: 'chord', content: 'C major', chords: ['C'] },
           { type: 'text', content: 'After 10 clean reps, try C → lift → C faster while keeping all notes even.' },
           { type: 'text', content: 'If one note is quieter, your finger curve is uneven. Adjust.' },
         ],
@@ -48,6 +49,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Find the A below Middle C. Thumb on A.' },
           { type: 'keys', content: 'A . C . E  (fingers: 1 – 3 – 5)' },
+          { type: 'chord', content: 'A minor', chords: ['Am'] },
           { type: 'text', content: 'Am chord 10 times slowly. Then alternate: C → Am → C → Am.' },
           { type: 'key',  content: 'C and Am share two notes (C and E). Your hand barely moves between them.' },
           { type: 'text', content: 'Count 4 beats on each chord: C(1234) Am(1234) C(1234) Am(1234).' },
@@ -76,6 +78,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Find F below Middle C. Thumb on F.' },
           { type: 'keys', content: 'F . A . C  (fingers: 1 – 3 – 5)' },
+          { type: 'chord', content: 'F major', chords: ['F'] },
           { type: 'text', content: 'F chord 10 times alone. Then C → F → C → F.' },
           { type: 'key',  content: 'F to C is the hardest jump this week — your thumb crosses one white key. Slow down specifically on that move.' },
           { type: 'text', content: 'Three-chord loop: C(4) → Am(4) → F(4). Repeat 4 times.' },
@@ -104,6 +107,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Find G below Middle C. Thumb on G.' },
           { type: 'keys', content: 'G . B . D  (fingers: 1 – 2 – 5)' },
+          { type: 'chord', content: 'G major', chords: ['G'] },
           { type: 'text', content: 'Note: B sits between two black keys. The finger placement feels different at first.' },
           { type: 'text', content: 'G chord 10 times alone. Then F → G → F → G.' },
           { type: 'key',  content: 'Try both 1–2–5 and 1–3–5 fingerings. Use whichever feels more stable.' },
@@ -132,6 +136,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'The loop: C(4 beats) → Am(4) → F(4) → G(4). Repeat without stopping.' },
           { type: 'keys', content: 'C–E–G  →  A–C–E  →  F–A–C  →  G–B–D' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Target: 4 complete loops at a slow, steady tempo.' },
           { type: 'key',  content: 'When you miss a chord, don\'t stop — land something close and keep the beat going. Stopping breaks the rhythm habit.' },
           { type: 'text', content: 'Final loop: try slightly faster than your first.' },
@@ -159,6 +164,7 @@ export const DAYS: Day[] = [
         label: 'Targeted drill', duration: '7 min',
         instructions: [
           { type: 'text', content: 'Identify your weakest transition from yesterday (most likely F→G or Am→F).' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Isolate just those two chords: back and forth 20 times, slowly.' },
           { type: 'key',  content: 'Slow is not a crutch — it\'s how the motor pattern gets written. Speed comes later automatically.' },
           { type: 'text', content: 'Then 3 full loops, consciously relaxing your hand on the problem transition.' },
@@ -182,6 +188,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Repeat Day 5 structure. Aim for 5 clean loops instead of 4.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Slightly faster tempo than last week\'s best.' },
           { type: 'key',  content: 'By the end of this week the loop should feel unhurried and connected — like music, not a chord exercise.' },
         ],
@@ -196,6 +203,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Isolate C→Am: 20 slow reps. Focus on zero hesitation between those two chords.' },
+          { type: 'chord', content: 'C → Am', chords: ['C', 'Am'] },
           { type: 'text', content: 'Then full loop 4 times.' },
           { type: 'key',  content: 'C and Am share C and E. Think of it as sliding one finger rather than jumping.' },
         ],
@@ -210,6 +218,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Isolate F→G: 20 slow reps. This is usually the last stubborn transition.' },
+          { type: 'chord', content: 'F → G', chords: ['F', 'G'] },
           { type: 'text', content: 'Then full loop 4 times.' },
           { type: 'key',  content: 'F→G requires the biggest hand shift. Watch your thumb — it should move first, not last.' },
         ],
@@ -224,6 +233,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Play the full 4-chord loop with eyes closed for at least 2 minutes.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'When you open your eyes, note which chord you drifted on.' },
           { type: 'key',  content: 'Closing your eyes forces your hand to own the shapes, not your eyes. This is an important milestone.' },
           { type: 'text', content: 'End with 4 open-eyed loops at your best tempo this week.' },
@@ -240,6 +250,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Use the EZ-220 metronome. Set it to 60 BPM.' },
           { type: 'text', content: 'Play the loop with 4 beats per chord at 60 BPM. Do 5 loops.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'key',  content: 'If the metronome makes you tense, turn it off. Internal tempo first. Metronome second.' },
           { type: 'text', content: 'If 60 BPM is easy, try 70. If it\'s hard, stay at 60.' },
         ],
@@ -254,6 +265,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Play 4 loops straight through as if someone is listening.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'No stopping. No restarting. When you miss — keep going.' },
           { type: 'key',  content: 'This mindset shift starts now. Performers don\'t stop. They recover. Train that from day one.' },
           { type: 'text', content: 'Record yourself on your phone for one loop. It\'s a baseline — you\'ll want it in Week 7.' },
@@ -272,6 +284,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Left pinky only. Find C two octaves below Middle C.' },
           { type: 'keys', content: 'LH sequence: C (pinky)  →  A  →  F  →  G' },
+          { type: 'chord', content: 'Left-hand roots', chords: ['LH-C', 'LH-A', 'LH-F', 'LH-G'] },
           { type: 'text', content: 'Each root note 4 times. Move through C → A → F → G slowly.' },
           { type: 'key',  content: 'You want the pinky landing confidently, not hunting. Watch it until it knows the way.' },
         ],
@@ -308,6 +321,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Full two-hand loop: LH root + RH chord for all four chords.' },
           { type: 'keys', content: '[LH C + RH C–E–G]  →  [LH A + RH A–C–E]  →  [LH F + RH F–A–C]  →  [LH G + RH G–B–D]' },
+          { type: 'chord', content: 'Right-hand chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: '4 beats per chord. Count aloud or tap your foot.' },
           { type: 'text', content: 'Target: 4 complete loops without the left hand losing its place.' },
           { type: 'key',  content: 'The left hand will want to watch the right. That\'s normal at this stage.' },
@@ -337,6 +351,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Record yourself on your phone for one loop. Play it back.' },
           { type: 'text', content: 'Do the hands land together, or does one lag? Which chord is the problem?' },
           { type: 'text', content: 'Isolate that chord: LH + RH together, 10 slow reps. Feel both hands as one action.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'key',  content: 'Synchronization feels like both hands are controlled by a single decision, not two.' },
           { type: 'text', content: 'Do 4 full loops after the isolation drill.' },
         ],
@@ -365,6 +380,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Instead of holding each chord 4 beats, try: play on beat 1, replay on beat 3.' },
           { type: 'text', content: 'Pattern per chord: PLAY–hold–PLAY–hold (beats 1–2–3–4).' },
           { type: 'text', content: 'LH plays once per chord (beat 1 only). RH plays twice per chord.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'key',  content: 'Keep the left hand simple — one note per chord. The rhythm comes from the right hand.' },
           { type: 'text', content: '4 loops with this pattern.' },
         ],
@@ -393,6 +409,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Alternate styles every loop:' },
           { type: 'text', content: 'Loop 1: hold 4 beats per chord (steady, simple).' },
           { type: 'text', content: 'Loop 2: play–hold–play–hold rhythm pattern.' },
+          { type: 'chord', content: 'The loop', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Do this 3 times (6 loops total).' },
           { type: 'key',  content: 'Switching styles proves your hands own the material, not just one pattern.' },
         ],
@@ -416,6 +433,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'C root position (C–E–G) → 1st inversion (E–G–C) → 2nd inversion (G–C–E) → back down.' },
           { type: 'keys', content: 'C–E–G  →  E–G–C  →  G–C–E  →  E–G–C  →  C–E–G' },
+          { type: 'chord', content: 'C — root · 1st · 2nd inversion', chords: ['C', 'C1', 'C2'] },
           { type: 'text', content: 'Repeat this up-down sequence 10 times. Each chord held 2 beats.' },
           { type: 'key',  content: 'You\'re not jumping — you\'re rolling through adjacent notes. Your hand stays in roughly the same area.' },
           { type: 'text', content: 'Left hand: just hold C the whole time. Don\'t move it.' },
@@ -438,8 +456,11 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Repeat yesterday\'s pattern (root → 1st → 2nd → 1st → root) for each chord.' },
           { type: 'keys', content: 'Am:  A–C–E  →  C–E–A  →  E–A–C' },
+          { type: 'chord', content: 'Am — root · 1st · 2nd', chords: ['Am', 'Am1', 'Am2'] },
           { type: 'keys', content: 'F:   F–A–C  →  A–C–F  →  C–F–A' },
+          { type: 'chord', content: 'F — root · 1st · 2nd', chords: ['F', 'F1', 'F2'] },
           { type: 'keys', content: 'G:   G–B–D  →  B–D–G  →  D–G–B' },
+          { type: 'chord', content: 'G — root · 1st · 2nd', chords: ['G', 'G1', 'G2'] },
           { type: 'text', content: '2 minutes on each chord.' },
           { type: 'key',  content: 'Look at the inversion reference freely — the goal is building shapes, not recall from memory.' },
         ],
@@ -468,6 +489,7 @@ export const DAYS: Day[] = [
           { type: 'text', content: 'Goal: play C → Am → F → G choosing the inversion that keeps your hand most stationary.' },
           { type: 'text', content: 'Suggested voice-led path:' },
           { type: 'keys', content: 'C: E–G–C (1st)  →  Am: E–A–C (2nd)  →  F: F–A–C (root)  →  G: D–G–B (2nd)' },
+          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'F', 'G2'] },
           { type: 'text', content: 'This path means your right hand barely moves. Most notes are shared or adjacent.' },
           { type: 'text', content: 'Play this specific sequence 8 times slowly. Left hand: root notes as before.' },
           { type: 'key',  content: 'It will feel awkward. That\'s the new motor pattern forming. Keep going slowly.' },
@@ -495,6 +517,7 @@ export const DAYS: Day[] = [
         label: 'Main drill', duration: '6 min',
         instructions: [
           { type: 'text', content: 'Same voice-led path: 1st-inv C → 2nd-inv Am → root F → 2nd-inv G.' },
+          { type: 'chord', content: 'Voice-led path', chords: ['C1', 'Am2', 'F', 'G2'] },
           { type: 'text', content: 'Gradually increase tempo over 6 minutes. Stay clean — if you miss, slow down.' },
           { type: 'text', content: 'Add the Day 16 rhythm pattern (play–hold–play–hold) in the right hand.' },
           { type: 'key',  content: 'Adding rhythm to inversions at the same time is ambitious. If it\'s too much, drop the rhythm and add it back next session.' },
@@ -520,6 +543,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Left hand: pinky on root, ring finger on 5th, played simultaneously.' },
           { type: 'keys', content: 'LH C: pinky=C ring=G  |  Am: pinky=A ring=E  |  F: pinky=F ring=C  |  G: pinky=G ring=D' },
+          { type: 'chord', content: 'Left hand: root + 5th', chords: ['C5th', 'A5th', 'F5th', 'G5th'] },
           { type: 'text', content: 'Left hand alone first: C root+5th 8 times, then Am, F, G.' },
           { type: 'text', content: 'Then full loop: LH root+5th + RH voice-led chords.' },
           { type: 'key',  content: 'The two-note left hand feels like a stretch at first. Keep the wrist relaxed — tension kills accuracy.' },
@@ -547,6 +571,7 @@ export const DAYS: Day[] = [
         label: 'Main drill', duration: '6 min',
         instructions: [
           { type: 'text', content: 'Full loop: LH root+5th + RH voice-led inversions + Day 16 rhythm in RH.' },
+          { type: 'chord', content: 'Left hand: root + 5th', chords: ['C5th', 'A5th', 'F5th', 'G5th'] },
           { type: 'text', content: '4 full loops. Increase tempo slightly each loop.' },
           { type: 'key',  content: 'Discomfort = learning. Persistent pain = stop. The stretch should feel like effort, not strain.' },
         ],
@@ -568,6 +593,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Arpeggio: left pinky plays root (beat 1) → 5th (beat 2) → root one octave up (beat 3) → rest (beat 4).' },
           { type: 'keys', content: 'C arpeggio:  C(beat1)  →  G(beat2)  →  C-high(beat3)  →  rest(beat4)' },
+          { type: 'chord', content: 'Left-hand arpeggios (root → 5th → octave)', chords: ['C-arp', 'A-arp', 'F-arp', 'G-arp'] },
           { type: 'text', content: 'Practice C arpeggio alone for 2 minutes. Hand stays in position — only fingers move.' },
           { type: 'text', content: 'Then Am, F, G arpeggios — 1 minute each.' },
           { type: 'key',  content: 'The arpeggio replaces the root note entirely. Right hand holds the chord while left hand moves.' },
@@ -597,6 +623,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Full combination: LH arpeggio + RH voice-led inversions.' },
           { type: 'keys', content: 'RH: E–G–C  →  E–A–C  →  F–A–C  →  D–G–B  |  LH: arpeggios on C, A, F, G' },
+          { type: 'chord', content: 'Right hand (voice-led)', chords: ['C1', 'Am2', 'F', 'G2'] },
           { type: 'text', content: 'Start with just C and Am for 2 minutes. Add F, then G.' },
           { type: 'key',  content: 'This combination is what players use for ballads. You\'re building a real technique.' },
           { type: 'text', content: '3 complete loops at a slow musical tempo.' },
@@ -640,6 +667,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Full combination with EZ-220 metronome at 70 BPM.' },
           { type: 'text', content: 'Each chord gets 4 beats. LH arpeggio fills beats 1–3. RH holds.' },
+          { type: 'chord', content: 'Left-hand arpeggios', chords: ['C-arp', 'A-arp', 'F-arp', 'G-arp'] },
           { type: 'text', content: '5 loops. If metronome destabilizes, turn it off — internal tempo first.' },
           { type: 'key',  content: 'By end of Week 6 this should feel automatic. Week 7 adds a real song on top.' },
         ],
@@ -660,6 +688,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Repeat Day 22 structure with LH root+5th, but push toward 80 BPM.' },
+          { type: 'chord', content: 'Left hand: root + 5th', chords: ['C5th', 'A5th', 'F5th', 'G5th'] },
           { type: 'text', content: '5 full loops. Start at 70, increase to 80 if clean.' },
           { type: 'key',  content: 'Clean at slow speed transfers to fast. Sloppy at fast speed transfers nothing.' },
         ],
@@ -675,6 +704,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Repeat Day 24 arpeggio structure at 75–80 BPM.' },
           { type: 'text', content: 'Full combination: LH arpeggio + RH voice-led chords.' },
+          { type: 'chord', content: 'Left-hand arpeggios', chords: ['C-arp', 'A-arp', 'F-arp', 'G-arp'] },
           { type: 'key',  content: 'Goal by Day 30: arpeggio loop at 80 BPM, clean. That\'s your foundation for the song work ahead.' },
         ],
       },
@@ -688,6 +718,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Identify your Week 7 song today. Good options using C–Am–F–G:' },
+          { type: 'chord', content: 'Your C–Am–F–G toolkit', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Let It Be (Beatles) · No Woman No Cry (Bob Marley) · Let Her Go (Passenger) · Someone Like You (Adele) · Leaving on a Jet Plane (John Denver)' },
           { type: 'text', content: 'Find a piano chord chart on chordify.net or ultimateguitar.com. Study the chord changes — don\'t play yet.' },
           { type: 'text', content: 'Practice your arpeggio loop for 8 minutes at 80 BPM to close out the session.' },
@@ -706,6 +737,7 @@ export const DAYS: Day[] = [
         label: 'Analysis', duration: '3 min',
         instructions: [
           { type: 'text', content: 'Look at your chord chart. Mark: how many unique chords? Where do they change? How fast?' },
+          { type: 'chord', content: 'Your core chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Identify the intro (first 4–8 bars). This is what you\'ll learn today.' },
           { type: 'key',  content: 'Most songs repeat the same chord sequence 4–6 times through verses and chorus. You only need to learn the pattern once.' },
         ],
@@ -715,6 +747,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Play the intro chord sequence with LH roots only. No arpeggio yet — learn the map first.' },
           { type: 'text', content: 'If the intro has an unfamiliar chord (Dm, Em), play the root note and a simple 3-note voicing.' },
+          { type: 'chord', content: 'Common extras', chords: ['Dm', 'Em'] },
           { type: 'text', content: 'Repeat the intro 6 times slowly.' },
         ],
       },
@@ -740,6 +773,7 @@ export const DAYS: Day[] = [
         label: 'Drill', duration: '7 min',
         instructions: [
           { type: 'text', content: 'Identify the verse chord sequence. Learn the first verse.' },
+          { type: 'chord', content: 'Your core chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: '4 chord-chart lines at a time. Each line 3 times before moving to the next.' },
           { type: 'key',  content: 'Don\'t start from the beginning every time. Master line 2 before looping back to line 1.' },
           { type: 'text', content: 'End with: intro → verse 1, played through once slowly.' },
@@ -767,6 +801,7 @@ export const DAYS: Day[] = [
         label: 'Drill', duration: '7 min',
         instructions: [
           { type: 'text', content: 'Find the chorus in your chord chart. Most choruses reuse the same 4 chords in different order or timing.' },
+          { type: 'chord', content: 'Your core chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Learn the chorus line by line.' },
           { type: 'text', content: 'End with: intro → verse → chorus, slowly.' },
           { type: 'key',  content: 'The verse-to-chorus transition is where timing usually changes. Mark that spot and slow down specifically there.' },
@@ -801,6 +836,7 @@ export const DAYS: Day[] = [
         label: 'Full run-through', duration: '4 min',
         instructions: [
           { type: 'text', content: 'Play the complete song start to finish, slowly.' },
+          { type: 'chord', content: 'Your core chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'When you hit an uncertain chord — play something close and keep going. Do not stop.' },
           { type: 'key',  content: 'A first full run-through will have mistakes. That\'s the point. Your brain now knows the shape of the whole song.' },
         ],
@@ -822,6 +858,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Play through the song 3 times, increasing tempo each time.' },
           { type: 'text', content: 'Third pass: at a pace that sounds like the actual song.' },
+          { type: 'chord', content: 'Your core chords', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Add LH arpeggio or root+5th — whichever feels stable at this tempo.' },
         ],
       },
@@ -845,6 +882,9 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: 'Choose your new key: G major (G–Em–C–D), A minor (Am–F–C–G), or D major (D–Bm–G–A).' },
+          { type: 'chord', content: 'G major', chords: ['G', 'Em', 'C', 'D'] },
+          { type: 'chord', content: 'A minor', chords: ['Am', 'F', 'C', 'G'] },
+          { type: 'chord', content: 'D major', chords: ['D', 'Bm', 'G', 'A'] },
           { type: 'text', content: 'Learn the 4 chords in root position, right hand only. Repeat the Week 1 Day 1–4 approach.' },
           { type: 'key',  content: 'It\'ll take 2 days instead of 4. The technique is already there — you\'re just learning new positions.' },
         ],
@@ -860,6 +900,7 @@ export const DAYS: Day[] = [
         instructions: [
           { type: 'text', content: 'Add LH roots to the new key chords. Full loop with both hands.' },
           { type: 'text', content: 'Notice: some shapes repeat from C major — Em uses the same shape as G, etc.' },
+          { type: 'chord', content: 'Example: G major key', chords: ['G', 'Em', 'C', 'D'] },
           { type: 'key',  content: 'Pattern recognition across keys speeds up learning dramatically. Your hands already know these shapes.' },
         ],
       },
@@ -873,6 +914,7 @@ export const DAYS: Day[] = [
         label: 'Session', duration: '10 min',
         instructions: [
           { type: 'text', content: '4 bars in C major, then 4 bars in the new key, alternating.' },
+          { type: 'chord', content: 'C major (for comparison)', chords: ['C', 'Am', 'F', 'G'] },
           { type: 'text', content: 'Do 5 full alternating loops.' },
           { type: 'key',  content: 'This starts building the ability to play songs that mix keys — which is most songs.' },
         ],
