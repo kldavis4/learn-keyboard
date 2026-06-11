@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Keyboard practice">
+  <rect width="32" height="32" rx="7" fill="#0F6E56"/>
+  <rect x="6" y="8" width="20" height="17" rx="2.5" fill="#ffffff"/>
+  <g stroke="#0F6E56" stroke-width="1">
+    <line x1="11" y1="9" x2="11" y2="24"/>
+    <line x1="16" y1="9" x2="16" y2="24"/>
+    <line x1="21" y1="9" x2="21" y2="24"/>
+  </g>
+  <rect x="9.3" y="8" width="3.4" height="9" rx="1" fill="#11221E"/>
+  <rect x="14.3" y="8" width="3.4" height="9" rx="1" fill="#11221E"/>
+</svg>
